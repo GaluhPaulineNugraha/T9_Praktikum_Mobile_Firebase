@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "558114255584",
+    "project_id": "praktikum-mobile-galuh",
+    "storage_bucket": "praktikum-mobile-galuh.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:558114255584:android:0b94296f38849094475685",
+        "android_client_info": {
+          "package_name": "com.example.praktikum_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0SFj6Su7gTM3f6ioe_86XxWeXCDHirgg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
